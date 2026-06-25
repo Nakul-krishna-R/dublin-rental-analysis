@@ -77,7 +77,7 @@ The intended audience is an **HR / talent team** setting salary bands and reloca
 - **Average newcomer premium across Dublin: ~+21%.**
 
 **Implication for HR:** budgeting a relocating hire's housing allowance off the published
-average will *under-fund* them — especially for central/southside postcodes, where they
+average will *under-fund* them, especially for central/southside postcodes, where they
 should plan for 25–45% above the headline RTB figure.
 
 ---
@@ -112,6 +112,6 @@ python daft_scraper.py
 
 The Daft.ie data was collected for **educational, non-commercial portfolio purposes only**,
 at **low volume** (~500 listings) with **delays between requests** to avoid burdening the
-site. No personal data (landlord names, contact details) was collected — only property
+site. No personal data (landlord names, contact details) was collected, only property
 facts (price, area, bedrooms). The data is a point-in-time snapshot and is not republished
 or resold.
