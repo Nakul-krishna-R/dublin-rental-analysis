@@ -1,4 +1,4 @@
-# Dublin Rental Market Analysis — Official Rents vs Live Asking Prices (2007–2025)
+# Dublin Rental Market Analysis - Official Rents vs Live Asking Prices (2007–2025)
 
 Analysing how Dublin rents have evolved over 18 years, and measuring the gap between
 **official registered rents** and **what a new mover actually pays today** — the
